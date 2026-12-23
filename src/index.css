@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #f8fafc;
+}
+/* Detalle de proyectos de Tecnología: el acento naranja pasa a cian. */
+.theme-tech {
+  --color-orange-300: var(--color-cyan-300);
+  --color-orange-400: var(--color-cyan-400);
+  --color-orange-500: var(--color-cyan-500);
+  --color-orange-600: var(--color-cyan-600);
+}

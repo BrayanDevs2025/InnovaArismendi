@@ -1,0 +1,2 @@
+La pagina de proyecto ahora se administra desde /admin.
+Sube estas fotos (si las tienes) desde el panel: antes.jpg, proceso.jpg, despues.jpg
